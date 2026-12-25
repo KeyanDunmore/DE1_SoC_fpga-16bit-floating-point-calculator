@@ -127,22 +127,17 @@ All test cases were compiled in Intel Quartus Prime Lite and verified directly o
 | **5a. Infinity Propagation** | $+\infty + 2.5 = +\infty$ | `7E00` | `4080` | `0` | **`InF`** | `LEDR[1]` |
 | **5b. Indeterminate NaN** | $+\infty - \infty = \text{NaN}$ | `7E00` | `7E00` | `1` | **`- nAn`** | `LEDR[2]`, `LEDR[8]` |
 
-### Board Output Gallery
+### Hardware Verification Photos
 
-| Test 1: `1.0 + 1.0 = 2.0` (`4000`) | Test 2: `2.5 + 1.25 = 3.75` (`41C0`) |
-| :---: | :---: |
-| ![Test 1: 4000](docs/images/test1_4000.jpg) | ![Test 2: 41C0](docs/images/test2_41C0.jpg) |
+All six physical DE1-SoC hardware test outputs (including `HEX3..0` readouts, subtraction indicator on `HEX4`, and active status `LEDR` flags) are documented in the PDF below:
 
-| Test 3: `1.25 - 1.25 = 0.0` (`- 0000`) | Test 4: `1.25 - 2.5 = -1.25` (`- bE80`) |
-| :---: | :---: |
-| ![Test 3: 0000](docs/images/test3_0000.jpg) | ![Test 4: bE80](docs/images/test4_BE80.jpg) |
-
-| Test 5a: `∞ + 2.5 = ∞` (`InF`) | Test 5b: `∞ - ∞ = NaN` (`- nAn`) |
-| :---: | :---: |
-| ![Test 5a: InF](docs/images/test5a_inf.jpg) | ![Test 5b: nAn](docs/images/test5b_nan.jpg) |
+📄 **[View DE1-SoC Hardware Verification Photos (PDF)](FP%20Calc%20.pdf)**
 
 ---
 
+## Repository Structure
+
+```text
 ## Repository Structure
 
 ```text
@@ -151,9 +146,5 @@ fpga-16bit-floating-point-calculator/
 │   ├── fp_add_sub.vhd           # 16-bit combinational floating-point ALU
 │   ├── disp7_fp.vhd             # Multi-mode active-low 7-segment decoder
 │   └── fp_calculator_top.vhd    # Top-level DE1-SoC wrapper & byte latches
-├── constraints/
-│   └── 316FinalProject.qsf      # Verified DE1-SoC pin assignments
-├── docs/
-│   ├── images/                  # Hardware verification board photos
-│   └── ECE316_Final_Report.pdf  # Complete lab report & design synthesis
+├── FP Calc .pdf                 # DE1-SoC hardware verification photos (Tests 1–5b)
 └── README.md
