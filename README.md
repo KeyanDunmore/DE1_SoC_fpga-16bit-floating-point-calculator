@@ -131,7 +131,7 @@ All test cases were compiled in Intel Quartus Prime Lite and verified directly o
 
 All six physical DE1-SoC hardware test outputs (including `HEX3..0` readouts, subtraction indicator on `HEX4`, and active status `LEDR` flags) are documented in the PDF below:
 
-📄 **[View DE1-SoC Hardware Verification Photos (PDF)]([FP%20Calc%20.pdf](https://github.com/KeyanDunmore/DE1_SoC_fpga-16bit-floating-point-calculator/blob/main/docs/FP%20Calc%20.pdf)**
+📄 **[View DE1-SoC Hardware Verification Photos (PDF)]([FP%20Calc%20.pdf]:https://github.com/KeyanDunmore/DE1_SoC_fpga-16bit-floating-point-calculator/blob/main/docs/FP%20Calc%20.pdf)**
 
 ---
 
